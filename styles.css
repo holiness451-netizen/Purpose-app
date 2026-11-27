@@ -1,0 +1,71 @@
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #EEF3F1; -webkit-tap-highlight-color: transparent; overscroll-behavior: none; }
+.pp{--lake:#0F4C5C;--lake2:#1D6B7C;--lakebg:#DCEBEA;--ink:#17262B;--muted:#5A6C70;--mist:#EEF3F1;--paper:#FBFCFB;--line:#D2DDD9;--gold:#B8832A;--goldbg:#F6ECD3;--plum:#6A3F5E;--plumbg:#F1E6EE;--ok:#2E7D5B;--okbg:#DDEFE6;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--mist);min-height:100vh;display:flex;justify-content:center;font-size:15px;line-height:1.45}
+.pp *{box-sizing:border-box}
+.pp .app{width:100%;max-width:460px;min-height:100vh;background:var(--paper);display:flex;flex-direction:column;box-shadow:0 0 0 1px var(--line)}
+.pp .scroll{flex:1;padding:22px 18px 28px}
+.pp .serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.pp h1.t1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:27px;line-height:1.18;font-weight:600;color:var(--lake);margin:0 0 6px}
+.pp h2.t2{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:20px;line-height:1.25;font-weight:600;color:var(--lake);margin:22px 0 8px}
+.pp h3.t3{font-size:15px;font-weight:650;margin:0 0 4px;color:var(--ink)}
+.pp .sub{color:var(--muted);font-size:14px}
+.pp .small{font-size:13px;color:var(--muted)}
+.pp .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px;margin:12px 0}
+.pp .card.flat{background:var(--mist);border-color:transparent}
+.pp .card.gold{background:var(--goldbg);border-color:#E6D3A2}
+.pp .card.plum{background:var(--plumbg);border-color:#DEC6D8}
+.pp .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:11px;padding:12px 16px;font:inherit;font-weight:620;cursor:pointer;background:var(--lake);color:#fff}
+.pp .btn:hover{background:var(--lake2)}
+.pp .btn.block{width:100%}
+.pp .btn.ghost{background:transparent;color:var(--lake);border:1px solid var(--line)}
+.pp .btn.ghost:hover{background:var(--lakebg)}
+.pp .btn.quiet{background:transparent;color:var(--muted);padding:8px 10px;font-weight:550}
+.pp .btn.danger{background:#fff;color:#9B3B2E;border:1px solid #E3BDB6}
+.pp .btn:disabled{opacity:.45;cursor:not-allowed}
+.pp .btn.sm{padding:8px 12px;font-size:14px;border-radius:10px}
+.pp .chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;cursor:pointer;margin:0 6px 6px 0}
+.pp .chip.on{background:var(--lake);border-color:var(--lake);color:#fff}
+.pp .chip.tag{background:var(--lakebg);border-color:transparent;color:var(--lake)}
+.pp .chip:focus-visible,.pp .btn:focus-visible,.pp .tab:focus-visible,.pp .pill:focus-visible,.pp input:focus-visible,.pp textarea:focus-visible,.pp select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.pp input[type=text],.pp input[type=date],.pp textarea,.pp select{width:100%;font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 12px}
+.pp textarea{min-height:104px;resize:vertical;line-height:1.5}
+.pp label.lbl{display:block;font-weight:600;font-size:14px;margin:12px 0 5px}
+.pp .bar{height:7px;background:var(--mist);border-radius:99px;overflow:hidden}
+.pp .bar>i{display:block;height:100%;background:var(--lake);border-radius:99px}
+.pp .row{display:flex;gap:10px;align-items:center}
+.pp .between{justify-content:space-between}
+.pp .wrap{flex-wrap:wrap}
+.pp .tabbar{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(6,1fr);background:var(--paper);border-top:1px solid var(--line);padding:6px 2px calc(6px + env(safe-area-inset-bottom))}
+.pp .tab{background:none;border:0;font:inherit;font-size:11px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;cursor:pointer;border-radius:10px}
+.pp .tab.on{color:var(--lake);font-weight:650}
+.pp .pills{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px;margin:0 -18px;padding-left:18px;padding-right:18px}
+.pp .pill{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.pp .pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.pp .badge{display:inline-block;border-radius:6px;padding:3px 8px;font-size:12.5px;font-weight:620}
+.pp .b-none{background:var(--mist);color:var(--muted)}
+.pp .b-worth{background:var(--goldbg);color:#7A5410}
+.pp .b-emerging{background:var(--lakebg);color:var(--lake)}
+.pp .b-strong{background:var(--lake);color:#fff}
+.pp .b-said{background:var(--lakebg);color:var(--lake)}
+.pp .b-pattern{background:var(--goldbg);color:#7A5410}
+.pp .b-possible{background:var(--plumbg);color:var(--plum)}
+.pp .b-try{background:var(--okbg);color:var(--ok)}
+.pp .quote{border-left:3px solid var(--gold);padding:2px 0 2px 12px;margin:8px 0;color:var(--ink)}
+.pp .msg{max-width:88%;padding:10px 13px;border-radius:14px;margin:8px 0;white-space:pre-wrap}
+.pp .msg.u{margin-left:auto;background:var(--lake);color:#fff;border-bottom-right-radius:4px}
+.pp .msg.a{background:var(--mist);border-bottom-left-radius:4px}
+.pp .msg.s{background:var(--plumbg);border:1px solid #DEC6D8}
+.pp table.mx{border-collapse:collapse;font-size:12.5px;min-width:520px}
+.pp table.mx th,.pp table.mx td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pp table.mx th{background:var(--mist);font-weight:620}
+.pp .scrollx{overflow-x:auto;margin:0 -4px}
+.pp .check{display:flex;gap:10px;align-items:flex-start;margin:10px 0;cursor:pointer}
+.pp .check input{margin-top:3px;width:18px;height:18px;accent-color:var(--lake)}
+.pp .hero{background:var(--lake);color:#fff;border-radius:18px;padding:20px 18px;margin:0 0 6px}
+.pp .hero h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-size:30px;line-height:1.15;margin:0 0 8px;font-weight:600}
+.pp .hero p{margin:0;opacity:.9}
+.pp .langrow{display:flex;gap:8px;margin-bottom:14px}
+@media (prefers-reduced-motion:no-preference){.pp .bar>i{transition:width .4s ease}}
+
+.pp .scroll { padding-top: calc(22px + env(safe-area-inset-top, 0px)); }
